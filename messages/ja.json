@@ -1,0 +1,303 @@
+{
+  "HomePage": {
+    "title": "イーロン・マスク",
+    "subtitle": "起業家とビジョナリー",
+    "description": "イーロン・マスクの公式履歴書とタイムライン - テスラCEO、SpaceX創設者など",
+    "currentRoles": "現在の役職",
+    "timeline": "タイムライン",
+    "contact": "連絡先",
+    "about": "イーロン・マスクについて",
+    "aboutText": "イーロン・リーヴ・マスクは実業家および投資家です。SpaceXの創設者、CEO、主任エンジニア；テスラ社のエンジェル投資家、CEO、製品アーキテクト；ソーシャルネットワーキングサービスXの所有者兼CEO；The Boring Companyの創設者；NeuralinkとOpenAIの共同創設者；そして慈善団体マスク財団の理事長を務めています。",
+    "ceoTesla": "テスラCEO兼製品アーキテクト",
+    "founderSpaceX": "SpaceX創設者、CEO兼主任エンジニア",
+    "ownerX": "X（旧Twitter）オーナー兼CEO",
+    "founderNeuralink": "Neuralink共同創設者",
+    "bornDate": "1971年6月28日生まれ（54歳）",
+    "birthPlace": "南アフリカ → カナダ → アメリカ",
+    "educationTitle": "学歴",
+    "careerHighlights": "キャリアハイライト",
+    "majorAchievements": "主な業績",
+    "coreCompetencies": "中核的能力",
+    "recentUpdates": "最新動向（2024-2025）",
+    "quote": "「未来は非常にワイルドになるでしょう。」- イーロン・マスク",
+    "education": {
+      "queensUniversity": {
+        "title": "クイーンズ大学",
+        "period": "1990 - 1992",
+        "degree": "学部（最初の2年間）",
+        "location": "カナダ・キングストン"
+      },
+      "upenn": {
+        "title": "ペンシルベニア大学",
+        "period": "1992 - 1995",
+        "degree1": "経済学学士（ウォートン校）",
+        "degree2": "物理学学士"
+      },
+      "stanford": {
+        "title": "スタンフォード大学",
+        "period": "1995",
+        "degree": "応用物理学博士課程",
+        "note": "（起業のため2日後に中退）"
+      }
+    },
+    "career": {
+      "zip2": {
+        "title": "Zip2",
+        "role": "共同創設者兼CTO",
+        "period": "1995 - 1999",
+        "description": "1999年にコンパックに3億700万ドルで売却。マスクは2200万ドルを獲得。"
+      },
+      "paypal": {
+        "title": "X.com / PayPal",
+        "role": "創設者兼CEO",
+        "period": "1999 - 2002",
+        "description": "PayPalは2002年にeBayに15億ドルで売却。マスクは1億6500万ドルを獲得。"
+      },
+      "spacex": {
+        "title": "SpaceX",
+        "role": "創設者、CEO兼主任エンジニア",
+        "period": "2002年 - 現在",
+        "achievement1": "• 2008年：ファルコン1初の軌道投入成功",
+        "achievement2": "• 2020年：クルードラゴン初の有人飛行",
+        "achievement3": "• 2025年：スターシップ9回目のテスト飛行で宇宙到達後制御分解"
+      },
+      "tesla": {
+        "title": "テスラ",
+        "role": "初期投資家 → 会長 → CEO/製品アーキテクト",
+        "period": "2004年 - 現在",
+        "achievement1": "• モデルS/3/Yの成功を主導、世界最高価値の自動車メーカーに",
+        "achievement2": "• 2025年：オースティンで初の完全自動運転モデルYフリートをテスト、6月納車予定"
+      }
+    },
+    "achievements": {
+      "reusableRockets": {
+        "title": "再利用可能ロケット",
+        "description": "SpaceXによる複数回の海上回収、第1段ロケット回収が定常運用に"
+      },
+      "starlink": {
+        "title": "スターリンク衛星コンステレーション",
+        "description": "6000基以上を打ち上げ、約4800基が稼働、グローバル低軌道ブロードバンドを提供"
+      },
+      "evRevolution": {
+        "title": "EV革命",
+        "description": "テスラ年間180万台以上の販売、電気自動車をニッチからメインストリームへ"
+      },
+      "fullSelfDriving": {
+        "title": "完全自動運転",
+        "description": "FSDベータ → ロボタクシー/無人運転モデルYが商用検証段階に"
+      },
+      "aiEcosystem": {
+        "title": "AIエコシステム",
+        "description": "OpenAI創設からxAI Grokまで、生成AIへの継続的投資"
+      },
+      "publicRecognition": {
+        "title": "社会的評価",
+        "description": "2021年タイム誌パーソン・オブ・ザ・イヤーおよび複数の業界賞"
+      }
+    },
+    "skills": [
+      "ロケット設計・システム工学",
+      "バッテリー・電気駆動系アーキテクチャ",
+      "大規模製造・サプライチェーン",
+      "製品ビジョン主導型リーダーシップ",
+      "学際的チーム管理",
+      "資本・メディア運営"
+    ],
+    "updates": {
+      "starshipMars": {
+        "title": "スターシップ火星ミッション",
+        "description": "データ収集のための複数回高高度テスト飛行、2026年「50%確率」火星貨物ミッション目標"
+      },
+      "xPlatform": {
+        "title": "Xプラットフォーム革新",
+        "description": "DMと決済統合に注力、XChatベータテスト開始"
+      },
+      "teslaRobotaxi": {
+        "title": "テスラロボタクシー",
+        "description": "北米ロボタクシーフリート閉鎖テスト中、2025年下半期商用運用開始予定"
+      },
+      "xaiEnterprise": {
+        "title": "xAI企業展開",
+        "description": "Grok AIを政府・企業セクターに展開、データセキュリティと協調に注力"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "ホーム",
+    "timeline": "タイムライン",
+    "contact": "連絡先",
+    "language": "言語"
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "cn": "中文",
+    "ja": "日本語"
+  },
+  "TimelinePage": {
+    "title": "イーロン・マスク タイムライン",
+    "subtitle": "イーロン・マスクのキャリアにおける主要なマイルストーンと成果",
+    "description": "イーロン・マスクの人生、成果、技術と宇宙探査への革命的貢献の包括的タイムライン。",
+    "events": {
+      "1971": {
+        "title": "南アフリカ・プレトリア生まれ",
+        "description": "イーロン・リーヴ・マスクが1971年6月28日に誕生"
+      },
+      "1989": {
+        "title": "カナダへ移住",
+        "description": "カナダ市民権を取得しカナダに移住"
+      },
+      "1990-1992": {
+        "title": "クイーンズ大学",
+        "description": "オンタリオ州キングストンのクイーンズ大学で学ぶ"
+      },
+      "1992-1995": {
+        "title": "ペンシルベニア大学",
+        "description": "経済学学士（ウォートン校）と物理学学士を取得"
+      },
+      "1995": {
+        "title": "スタンフォード博士課程（中退）",
+        "description": "スタンフォード大学応用物理学博士課程に入学、Zip2を始めるため2日後に中退"
+      },
+      "1995-1999": {
+        "title": "Zip2共同創設者",
+        "description": "都市ガイドソフトウェア会社Zip2を共同創設。コンパックに3億700万ドルで売却"
+      },
+      "1999-2002": {
+        "title": "X.com / PayPal創設者",
+        "description": "X.comを創設、ConffinityとマージしてPayPalに。eBayに15億ドルで売却"
+      },
+      "2002": {
+        "title": "SpaceX設立",
+        "description": "宇宙輸送コスト削減を目標に宇宙探査技術公社を設立"
+      },
+      "2004": {
+        "title": "テスラ初期投資家",
+        "description": "テスラモーターズに会長兼製品アーキテクトとして参加、後にCEOに"
+      },
+      "2008-falcon": {
+        "title": "ファルコン1成功",
+        "description": "SpaceXのファルコン1が民間資金による初の軌道到達ロケットに"
+      },
+      "2008-roadster": {
+        "title": "テスラロードスター発売",
+        "description": "テスラロードスターがリチウムイオン電池使用の初の公道走行可能電気自動車に"
+      },
+      "2012-dragon": {
+        "title": "ドラゴンがISSへ",
+        "description": "SpaceXドラゴンが国際宇宙ステーションを訪問した初の商業宇宙船に"
+      },
+      "2012-models": {
+        "title": "テスラモデルS発売",
+        "description": "テスラモデルS高級セダン発売、電気自動車市場を革命的に変化"
+      },
+      "2015-landing": {
+        "title": "ファルコン9着陸",
+        "description": "軌道級ロケットブースターの初回収成功"
+      },
+      "2015-openai": {
+        "title": "OpenAI共同創設者",
+        "description": "汎用人工知能が人類に利益をもたらすことを確実にするためOpenAIを共同創設"
+      },
+      "2016-neuralink": {
+        "title": "Neuralink設立",
+        "description": "脳コンピュータインタフェース技術開発のためNeuralink設立"
+      },
+      "2016-boring": {
+        "title": "ボーリングカンパニー",
+        "description": "交通渋滞軽減のためトンネル建設会社を設立"
+      },
+      "2017": {
+        "title": "テスラモデル3量産",
+        "description": "テスラモデル3の大量生産開始、電気自動車をメインストリームに"
+      },
+      "2018": {
+        "title": "ファルコンヘビー打ち上げ",
+        "description": "SpaceXファルコンヘビー成功打ち上げ、テスラロードスターを宇宙に送る"
+      },
+      "2019": {
+        "title": "スターリンク星座",
+        "description": "グローバルインターネットカバレッジのため初のスターリンク衛星群を打ち上げ"
+      },
+      "2020": {
+        "title": "クルードラゴン成功",
+        "description": "SpaceXクルードラゴンがNASA宇宙飛行士をISSに正常輸送"
+      },
+      "2021": {
+        "title": "TIME誌パーソン・オブ・ザ・イヤー",
+        "description": "TIME誌のパーソン・オブ・ザ・イヤーに選出"
+      },
+      "2022": {
+        "title": "Twitter買収",
+        "description": "Twitterを440億ドルで買収、後にXにリブランド"
+      },
+      "2023": {
+        "title": "xAI設立",
+        "description": "AIを通じて宇宙の真の本質を理解するためxAIを設立"
+      },
+      "2024": {
+        "title": "Grok AI発売",
+        "description": "xAIがリアルタイム知識を持つAIアシスタントGrokを発売"
+      },
+      "2025": {
+        "title": "ロボタクシーテスト",
+        "description": "テスラが完全自動運転ロボタクシーフリートの閉鎖テストを開始"
+      }
+    },
+    "stats": {
+      "companiesFounded": "設立企業数",
+      "starlinkSatellites": "スターリンク衛星",
+      "teslaCarsSold": "テスラ車販売台数（2023）",
+      "yearsOfInnovation": "イノベーション年数"
+    }
+  },
+  "ContactPage": {
+    "title": "連絡先情報",
+    "subtitle": "イーロン・マスクに連絡またはフォロー",
+    "social": "ソーシャルメディア",
+    "companies": "企業",
+    "primaryContact": "主要連絡先",
+    "bestWay": "イーロン・マスクに連絡する最良の方法",
+    "twitterDescription": "イーロン・マスクはX（旧Twitter）で最も活発で、アップデートの共有、質問への回答、コミュニティとの交流を行っています。",
+    "followButton": "@elonmuskをフォロー",
+    "contactGuidelines": "連絡ガイドライン",
+    "whatToExpect": "期待できること",
+    "bestPractices": "ベストプラクティス",
+    "visitWebsite": "ウェブサイトを訪問",
+    "note": "注意：これはデモ履歴書サイトです。実際のビジネスのお問い合わせは、公式チャンネルをご利用ください。",
+    "links": {
+      "twitter": {
+        "name": "X（Twitter）",
+        "handle": "@elonmusk",
+        "description": "イーロンの考え、アップデート、ミームをフォロー"
+      },
+      "tesla": {
+        "name": "テスラ",
+        "handle": "tesla.com",
+        "description": "電気自動車と持続可能エネルギー"
+      },
+      "spacex": {
+        "name": "SpaceX",
+        "handle": "spacex.com",
+        "description": "生命を多惑星種に"
+      },
+      "neuralink": {
+        "name": "Neuralink",
+        "handle": "neuralink.com",
+        "description": "脳コンピュータインタフェース開発"
+      }
+    },
+    "expectations": [
+      "• イーロンはX/Twitterで非常に活発",
+      "• 興味深い質問によく回答",
+      "• 技術的議論を歓迎",
+      "• ミームとユーモアを好む"
+    ],
+    "practices": [
+      "• メッセージは簡潔明瞭に",
+      "• 関連する背景やデータを含める",
+      "• 敬意を持ち建設的に",
+      "• スパムや重複メッセージを避ける"
+    ],
+    "inspirationalQuote": "「フィードバックループを持つことが非常に重要だと思います。自分が何をしたか、どうすればもっと良くできるかを常に考えることです。」"
+  }
+} 

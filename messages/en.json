@@ -1,0 +1,303 @@
+{
+  "HomePage": {
+    "title": "Elon Musk",
+    "subtitle": "Entrepreneur & Visionary",
+    "description": "Official resume and timeline of Elon Musk - CEO of Tesla, SpaceX, and more",
+    "currentRoles": "Current Roles",
+    "timeline": "Timeline",
+    "contact": "Contact",
+    "about": "About Elon Musk",
+    "aboutText": "Elon Reeve Musk is a business magnate and investor. He is the founder, CEO, and chief engineer at SpaceX; angel investor, CEO, and product architect of Tesla, Inc.; owner and CEO of social networking service X; founder of The Boring Company; co-founder of Neuralink and OpenAI; and president of the philanthropic Musk Foundation.",
+    "ceoTesla": "CEO & Product Architect at Tesla",
+    "founderSpaceX": "Founder, CEO & Chief Engineer at SpaceX",
+    "ownerX": "Owner & CEO of X (formerly Twitter)",
+    "founderNeuralink": "Co-founder of Neuralink",
+    "bornDate": "Born June 28, 1971 (Age 54)",
+    "birthPlace": "South Africa → Canada → USA",
+    "educationTitle": "Education",
+    "careerHighlights": "Career Highlights",
+    "majorAchievements": "Major Achievements",
+    "coreCompetencies": "Core Competencies",
+    "recentUpdates": "Recent Updates (2024-2025)",
+    "quote": "\"The future is going to be wild.\" - Elon Musk",
+    "education": {
+      "queensUniversity": {
+        "title": "Queen's University",
+        "period": "1990 - 1992",
+        "degree": "Undergraduate (First two years)",
+        "location": "Kingston, Canada"
+      },
+      "upenn": {
+        "title": "University of Pennsylvania",
+        "period": "1992 - 1995",
+        "degree1": "B.Sc. Economics (Wharton School)",
+        "degree2": "B.Sc. Physics"
+      },
+      "stanford": {
+        "title": "Stanford University",
+        "period": "1995",
+        "degree": "Applied Physics PhD",
+        "note": "(Dropped out after 2 days to start a company)"
+      }
+    },
+    "career": {
+      "zip2": {
+        "title": "Zip2",
+        "role": "Co-founder & CTO",
+        "period": "1995 - 1999",
+        "description": "Acquired by Compaq for $307M in 1999. Musk earned $22M from the sale."
+      },
+      "paypal": {
+        "title": "X.com / PayPal",
+        "role": "Founder & CEO",
+        "period": "1999 - 2002",
+        "description": "PayPal acquired by eBay for $1.5B in 2002. Musk earned $165M from the sale."
+      },
+      "spacex": {
+        "title": "SpaceX",
+        "role": "Founder, CEO & Chief Engineer",
+        "period": "2002 - Present",
+        "achievement1": "• 2008: Falcon 1 first successful orbital launch",
+        "achievement2": "• 2020: Crew Dragon first crewed flight",
+        "achievement3": "• 2025: Starship 9th test flight reached space before controlled disassembly"
+      },
+      "tesla": {
+        "title": "Tesla",
+        "role": "Early Investor → Chairman → CEO/Product Architect",
+        "period": "2004 - Present",
+        "achievement1": "• Led Model S/3/Y success, became world's most valuable automaker",
+        "achievement2": "• 2025: Testing first fully autonomous Model Y fleet in Austin, delivery planned June"
+      }
+    },
+    "achievements": {
+      "reusableRockets": {
+        "title": "Reusable Rockets",
+        "description": "SpaceX multiple ocean recoveries, first-stage rocket recovery now routine"
+      },
+      "starlink": {
+        "title": "Starlink Constellation",
+        "description": "6,000+ satellites launched, ~4,800 operational, providing global low-orbit broadband"
+      },
+      "evRevolution": {
+        "title": "EV Revolution",
+        "description": "Tesla 1.8M+ annual sales, transformed electric vehicles from niche to mainstream"
+      },
+      "fullSelfDriving": {
+        "title": "Full Self-Driving",
+        "description": "FSD Beta → Robotaxi/Driverless Model Y entering commercial validation phase"
+      },
+      "aiEcosystem": {
+        "title": "AI Ecosystem",
+        "description": "From OpenAI founding to xAI Grok, continuous investment in generative AI"
+      },
+      "publicRecognition": {
+        "title": "Public Recognition",
+        "description": "2021 TIME Person of the Year and multiple industry awards"
+      }
+    },
+    "skills": [
+      "Rocket Design & Systems Engineering",
+      "Battery & Electric Drivetrain Architecture",
+      "Large-scale Manufacturing & Supply Chain",
+      "Product Vision-driven Leadership",
+      "Cross-disciplinary Team Management",
+      "Capital & Media Operations"
+    ],
+    "updates": {
+      "starshipMars": {
+        "title": "Starship Mars Mission",
+        "description": "Multiple high-altitude test flights collecting data, targeting 2026 \"50% probability\" Mars cargo mission"
+      },
+      "xPlatform": {
+        "title": "X Platform Innovation",
+        "description": "Focus on DM and payment integration, launched XChat beta testing"
+      },
+      "teslaRobotaxi": {
+        "title": "Tesla Robotaxi",
+        "description": "North America Robotaxi fleet in closed testing, first batch planned for H2 2025 commercial operation"
+      },
+      "xaiEnterprise": {
+        "title": "xAI Enterprise Expansion",
+        "description": "Expanding Grok AI to government and enterprise sectors, focus on data security and collaboration"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "timeline": "Timeline", 
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "cn": "中文",
+    "ja": "日本語"
+  },
+  "TimelinePage": {
+    "title": "Elon Musk Timeline",
+    "subtitle": "Key milestones and achievements throughout Elon Musk's career",
+    "description": "A comprehensive timeline of Elon Musk's life, achievements, and revolutionary contributions to technology and space exploration.",
+    "events": {
+      "1971": {
+        "title": "Born in Pretoria, South Africa",
+        "description": "Elon Reeve Musk born on June 28, 1971"
+      },
+      "1989": {
+        "title": "Moved to Canada",
+        "description": "Obtained Canadian citizenship and moved to Canada"
+      },
+      "1990-1992": {
+        "title": "Queen's University",
+        "description": "Studied at Queen's University in Kingston, Ontario"
+      },
+      "1992-1995": {
+        "title": "University of Pennsylvania",
+        "description": "Earned B.Sc. in Economics (Wharton) and B.Sc. in Physics"
+      },
+      "1995": {
+        "title": "Stanford PhD (Dropped Out)",
+        "description": "Enrolled in Applied Physics PhD at Stanford, dropped out after 2 days to start Zip2"
+      },
+      "1995-1999": {
+        "title": "Zip2 Co-founder",
+        "description": "Co-founded Zip2, a city guide software company. Sold to Compaq for $307M"
+      },
+      "1999-2002": {
+        "title": "X.com / PayPal Founder",
+        "description": "Founded X.com, which merged with Confinity to become PayPal. Sold to eBay for $1.5B"
+      },
+      "2002": {
+        "title": "SpaceX Founded",
+        "description": "Founded Space Exploration Technologies Corp. with goal of reducing space transportation costs"
+      },
+      "2004": {
+        "title": "Tesla Early Investor",
+        "description": "Joined Tesla Motors as chairman and product architect, later became CEO"
+      },
+      "2008-falcon": {
+        "title": "Falcon 1 Success",
+        "description": "SpaceX's Falcon 1 becomes first privately-funded rocket to reach orbit"
+      },
+      "2008-roadster": {
+        "title": "Tesla Roadster Launch",
+        "description": "Tesla Roadster becomes first highway-legal electric vehicle to use lithium-ion batteries"
+      },
+      "2012-dragon": {
+        "title": "Dragon to ISS",
+        "description": "SpaceX Dragon becomes first commercial spacecraft to visit International Space Station"
+      },
+      "2012-models": {
+        "title": "Tesla Model S Launch",
+        "description": "Tesla Model S luxury sedan launched, revolutionizing electric vehicle market"
+      },
+      "2015-landing": {
+        "title": "Falcon 9 Landing",
+        "description": "First successful landing of an orbital-class rocket booster"
+      },
+      "2015-openai": {
+        "title": "OpenAI Co-founder",
+        "description": "Co-founded OpenAI to ensure artificial general intelligence benefits humanity"
+      },
+      "2016-neuralink": {
+        "title": "Neuralink Founded",
+        "description": "Founded Neuralink to develop brain-computer interface technology"
+      },
+      "2016-boring": {
+        "title": "The Boring Company",
+        "description": "Founded tunnel construction company to reduce traffic congestion"
+      },
+      "2017": {
+        "title": "Tesla Model 3 Production",
+        "description": "Tesla Model 3 mass production begins, making electric vehicles mainstream"
+      },
+      "2018": {
+        "title": "Falcon Heavy Launch",
+        "description": "SpaceX Falcon Heavy successfully launches, sending Tesla Roadster to space"
+      },
+      "2019": {
+        "title": "Starlink Constellation",
+        "description": "First batch of Starlink satellites launched for global internet coverage"
+      },
+      "2020": {
+        "title": "Crew Dragon Success",
+        "description": "SpaceX Crew Dragon successfully transports NASA astronauts to ISS"
+      },
+      "2021": {
+        "title": "TIME Person of the Year",
+        "description": "Named TIME Magazine's Person of the Year"
+      },
+      "2022": {
+        "title": "Twitter Acquisition",
+        "description": "Acquired Twitter for $44 billion, later rebranded to X"
+      },
+      "2023": {
+        "title": "xAI Founded",
+        "description": "Founded xAI to understand the true nature of the universe through AI"
+      },
+      "2024": {
+        "title": "Grok AI Launch",
+        "description": "xAI launched Grok, an AI assistant with real-time knowledge"
+      },
+      "2025": {
+        "title": "Robotaxi Testing",
+        "description": "Tesla begins closed testing of fully autonomous Robotaxi fleet"
+      }
+    },
+    "stats": {
+      "companiesFounded": "Companies Founded",
+      "starlinkSatellites": "Starlink Satellites",
+      "teslaCarsSold": "Tesla Cars Sold (2023)",
+      "yearsOfInnovation": "Years of Innovation"
+    }
+  },
+  "ContactPage": {
+    "title": "Contact Information",
+    "subtitle": "Get in touch or follow Elon Musk",
+    "social": "Social Media",
+    "companies": "Companies",
+    "primaryContact": "Primary Contact",
+    "bestWay": "The best way to reach Elon Musk",
+    "twitterDescription": "Elon Musk is most active on X (formerly Twitter) where he shares updates, responds to questions, and engages with the community.",
+    "followButton": "Follow @elonmusk",
+    "contactGuidelines": "Contact Guidelines",
+    "whatToExpect": "What to Expect",
+    "bestPractices": "Best Practices",
+    "visitWebsite": "Visit Website",
+    "note": "Note: This is a demo resume website. For actual business inquiries, please use official channels.",
+    "links": {
+      "twitter": {
+        "name": "X (Twitter)",
+        "handle": "@elonmusk",
+        "description": "Follow Elon's thoughts, updates, and memes"
+      },
+      "tesla": {
+        "name": "Tesla",
+        "handle": "tesla.com",
+        "description": "Electric vehicles and sustainable energy"
+      },
+      "spacex": {
+        "name": "SpaceX",
+        "handle": "spacex.com",
+        "description": "Making life multiplanetary"
+      },
+      "neuralink": {
+        "name": "Neuralink",
+        "handle": "neuralink.com",
+        "description": "Developing brain-computer interfaces"
+      }
+    },
+    "expectations": [
+      "• Elon is very active on X/Twitter",
+      "• He often responds to interesting questions",
+      "• Technical discussions are welcomed",
+      "• Memes and humor are appreciated"
+    ],
+    "practices": [
+      "• Keep messages concise and clear",
+      "• Include relevant context or data",
+      "• Be respectful and constructive",
+      "• Avoid spam or repetitive messages"
+    ],
+    "inspirationalQuote": "\"I think it's very important to have a feedback loop, where you're constantly thinking about what you've done and how you could be doing it better.\""
+  }
+} 

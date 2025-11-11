@@ -1,0 +1,303 @@
+{
+  "HomePage": {
+    "title": "埃隆·马斯克",
+    "subtitle": "企业家与远见者",
+    "description": "埃隆·马斯克官方简历和时间线 - 特斯拉CEO、SpaceX创始人等",
+    "currentRoles": "当前职位",
+    "timeline": "时间线",
+    "contact": "联系方式",
+    "about": "关于埃隆·马斯克",
+    "aboutText": "埃隆·里夫·马斯克是一位商业巨头和投资者。他是SpaceX的创始人、CEO和首席工程师；特斯拉公司的天使投资人、CEO和产品架构师；社交网络服务X的所有者和CEO；The Boring Company的创始人；Neuralink和OpenAI的联合创始人；以及慈善机构马斯克基金会的主席。",
+    "ceoTesla": "特斯拉CEO兼产品架构师",
+    "founderSpaceX": "SpaceX创始人、CEO兼首席工程师",
+    "ownerX": "X（原推特）所有者兼CEO",
+    "founderNeuralink": "Neuralink联合创始人",
+    "bornDate": "1971年6月28日出生（54岁）",
+    "birthPlace": "南非 → 加拿大 → 美国",
+    "educationTitle": "教育背景",
+    "careerHighlights": "职业亮点",
+    "majorAchievements": "主要成就",
+    "coreCompetencies": "核心能力",
+    "recentUpdates": "最新动态（2024-2025）",
+    "quote": "\"未来将会非常疯狂。\" - 埃隆·马斯克",
+    "education": {
+      "queensUniversity": {
+        "title": "女王大学",
+        "period": "1990 - 1992",
+        "degree": "本科（前两年）",
+        "location": "加拿大金斯顿"
+      },
+      "upenn": {
+        "title": "宾夕法尼亚大学",
+        "period": "1992 - 1995",
+        "degree1": "经济学学士（沃顿商学院）",
+        "degree2": "物理学学士"
+      },
+      "stanford": {
+        "title": "斯坦福大学",
+        "period": "1995",
+        "degree": "应用物理学博士",
+        "note": "（入学2天后辍学创业）"
+      }
+    },
+    "career": {
+      "zip2": {
+        "title": "Zip2",
+        "role": "联合创始人兼CTO",
+        "period": "1995 - 1999",
+        "description": "1999年被康柏公司以3.07亿美元收购。马斯克从中获得2200万美元。"
+      },
+      "paypal": {
+        "title": "X.com / PayPal",
+        "role": "创始人兼CEO",
+        "period": "1999 - 2002",
+        "description": "PayPal于2002年被eBay以15亿美元收购。马斯克从中获得1.65亿美元。"
+      },
+      "spacex": {
+        "title": "SpaceX",
+        "role": "创始人、CEO兼首席工程师",
+        "period": "2002年 - 至今",
+        "achievement1": "• 2008年：猎鹰1号首次成功轨道发射",
+        "achievement2": "• 2020年：载人龙飞船首次载人飞行",
+        "achievement3": "• 2025年：星舰第9次试飞到达太空后受控解体"
+      },
+      "tesla": {
+        "title": "特斯拉",
+        "role": "早期投资者 → 董事长 → CEO/产品架构师",
+        "period": "2004年 - 至今",
+        "achievement1": "• 领导Model S/3/Y成功，成为全球最有价值汽车制造商",
+        "achievement2": "• 2025年：在奥斯汀测试首批全自动驾驶Model Y车队，计划6月交付"
+      }
+    },
+    "achievements": {
+      "reusableRockets": {
+        "title": "可重复使用火箭",
+        "description": "SpaceX多次海上回收，一级火箭回收现已成为常规操作"
+      },
+      "starlink": {
+        "title": "星链卫星星座",
+        "description": "已发射6000+颗卫星，约4800颗在运行，提供全球低轨宽带服务"
+      },
+      "evRevolution": {
+        "title": "电动车革命",
+        "description": "特斯拉年销量180万+，将电动车从小众推向主流"
+      },
+      "fullSelfDriving": {
+        "title": "完全自动驾驶",
+        "description": "FSD测试版 → 无人出租车/无人驾驶Model Y进入商业验证阶段"
+      },
+      "aiEcosystem": {
+        "title": "AI生态系统",
+        "description": "从OpenAI创立到xAI Grok，持续投资生成式AI"
+      },
+      "publicRecognition": {
+        "title": "公众认可",
+        "description": "2021年《时代》杂志年度人物及多项行业奖项"
+      }
+    },
+    "skills": [
+      "火箭设计与系统工程",
+      "电池与电驱动系统架构",
+      "大规模制造与供应链",
+      "产品愿景驱动的领导力",
+      "跨学科团队管理",
+      "资本与媒体运营"
+    ],
+    "updates": {
+      "starshipMars": {
+        "title": "星舰火星任务",
+        "description": "多次高空试飞收集数据，目标2026年\"50%概率\"火星货运任务"
+      },
+      "xPlatform": {
+        "title": "X平台创新",
+        "description": "专注于私信和支付集成，推出XChat测试版"
+      },
+      "teslaRobotaxi": {
+        "title": "特斯拉无人出租车",
+        "description": "北美无人出租车车队封闭测试中，首批计划2025年下半年商业运营"
+      },
+      "xaiEnterprise": {
+        "title": "xAI企业扩展",
+        "description": "将Grok AI扩展到政府和企业部门，专注数据安全与协作"
+      }
+    }
+  },
+  "Navigation": {
+    "home": "首页",
+    "timeline": "时间线",
+    "contact": "联系方式",
+    "language": "语言"
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "cn": "中文",
+    "ja": "日本語"
+  },
+  "TimelinePage": {
+    "title": "埃隆·马斯克时间线",
+    "subtitle": "埃隆·马斯克职业生涯中的关键里程碑和成就",
+    "description": "埃隆·马斯克生活、成就和对技术与太空探索的革命性贡献的全面时间线。",
+    "events": {
+      "1971": {
+        "title": "出生于南非比勒陀利亚",
+        "description": "埃隆·里夫·马斯克于1971年6月28日出生"
+      },
+      "1989": {
+        "title": "移居加拿大",
+        "description": "获得加拿大公民身份并移居加拿大"
+      },
+      "1990-1992": {
+        "title": "女王大学",
+        "description": "在安大略省金斯顿的女王大学就读"
+      },
+      "1992-1995": {
+        "title": "宾夕法尼亚大学",
+        "description": "获得经济学学士学位（沃顿商学院）和物理学学士学位"
+      },
+      "1995": {
+        "title": "斯坦福博士（辍学）",
+        "description": "进入斯坦福大学应用物理学博士项目，2天后辍学创办Zip2"
+      },
+      "1995-1999": {
+        "title": "Zip2联合创始人",
+        "description": "联合创办Zip2城市指南软件公司。以3.07亿美元出售给康柏"
+      },
+      "1999-2002": {
+        "title": "X.com / PayPal创始人",
+        "description": "创办X.com，后与Confinity合并成为PayPal。以15亿美元出售给eBay"
+      },
+      "2002": {
+        "title": "SpaceX成立",
+        "description": "创办太空探索技术公司，目标是降低太空运输成本"
+      },
+      "2004": {
+        "title": "特斯拉早期投资者",
+        "description": "以董事长和产品架构师身份加入特斯拉汽车，后成为CEO"
+      },
+      "2008-falcon": {
+        "title": "猎鹰1号成功",
+        "description": "SpaceX的猎鹰1号成为首个由私人资助进入轨道的火箭"
+      },
+      "2008-roadster": {
+        "title": "特斯拉Roadster发布",
+        "description": "特斯拉Roadster成为首个使用锂离子电池的公路合法电动车"
+      },
+      "2012-dragon": {
+        "title": "龙飞船抵达国际空间站",
+        "description": "SpaceX龙飞船成为首个访问国际空间站的商业航天器"
+      },
+      "2012-models": {
+        "title": "特斯拉Model S发布",
+        "description": "特斯拉Model S豪华轿车发布，革命性地改变了电动车市场"
+      },
+      "2015-landing": {
+        "title": "猎鹰9号着陆",
+        "description": "首次成功回收轨道级火箭助推器"
+      },
+      "2015-openai": {
+        "title": "OpenAI联合创始人",
+        "description": "联合创办OpenAI，确保通用人工智能造福人类"
+      },
+      "2016-neuralink": {
+        "title": "Neuralink成立",
+        "description": "创办Neuralink开发脑机接口技术"
+      },
+      "2016-boring": {
+        "title": "无聊公司",
+        "description": "创办隧道建设公司以减少交通拥堵"
+      },
+      "2017": {
+        "title": "特斯拉Model 3量产",
+        "description": "特斯拉Model 3开始大规模生产，使电动车成为主流"
+      },
+      "2018": {
+        "title": "猎鹰重型火箭发射",
+        "description": "SpaceX猎鹰重型火箭成功发射，将特斯拉Roadster送入太空"
+      },
+      "2019": {
+        "title": "星链星座",
+        "description": "首批星链卫星发射，为全球互联网覆盖提供服务"
+      },
+      "2020": {
+        "title": "载人龙飞船成功",
+        "description": "SpaceX载人龙飞船成功运送NASA宇航员到国际空间站"
+      },
+      "2021": {
+        "title": "《时代》杂志年度人物",
+        "description": "被评为《时代》杂志年度人物"
+      },
+      "2022": {
+        "title": "收购Twitter",
+        "description": "以440亿美元收购Twitter，后更名为X"
+      },
+      "2023": {
+        "title": "xAI成立",
+        "description": "创办xAI，通过AI理解宇宙的真实本质"
+      },
+      "2024": {
+        "title": "Grok AI发布",
+        "description": "xAI发布Grok，一个具有实时知识的AI助手"
+      },
+      "2025": {
+        "title": "无人出租车测试",
+        "description": "特斯拉开始封闭测试完全自动驾驶无人出租车车队"
+      }
+    },
+    "stats": {
+      "companiesFounded": "创办公司",
+      "starlinkSatellites": "星链卫星",
+      "teslaCarsSold": "特斯拉汽车销量（2023）",
+      "yearsOfInnovation": "创新年数"
+    }
+  },
+  "ContactPage": {
+    "title": "联系信息",
+    "subtitle": "联系或关注埃隆·马斯克",
+    "social": "社交媒体",
+    "companies": "公司",
+    "primaryContact": "主要联系方式",
+    "bestWay": "联系埃隆·马斯克的最佳方式",
+    "twitterDescription": "埃隆·马斯克在X（原推特）上最为活跃，他在这里分享更新、回复问题并与社区互动。",
+    "followButton": "关注 @elonmusk",
+    "contactGuidelines": "联系指南",
+    "whatToExpect": "预期内容",
+    "bestPractices": "最佳实践",
+    "visitWebsite": "访问网站",
+    "note": "注意：这是一个演示简历网站。如需实际商业咨询，请使用官方渠道。",
+    "links": {
+      "twitter": {
+        "name": "X（推特）",
+        "handle": "@elonmusk",
+        "description": "关注埃隆的想法、更新和趣图"
+      },
+      "tesla": {
+        "name": "特斯拉",
+        "handle": "tesla.com",
+        "description": "电动汽车和可持续能源"
+      },
+      "spacex": {
+        "name": "SpaceX",
+        "handle": "spacex.com",
+        "description": "让生命成为多行星物种"
+      },
+      "neuralink": {
+        "name": "Neuralink",
+        "handle": "neuralink.com",
+        "description": "开发脑机接口技术"
+      }
+    },
+    "expectations": [
+      "• 埃隆在X/推特上非常活跃",
+      "• 他经常回复有趣的问题",
+      "• 欢迎技术讨论",
+      "• 喜欢幽默和趣图"
+    ],
+    "practices": [
+      "• 保持信息简洁明了",
+      "• 包含相关背景或数据",
+      "• 保持尊重和建设性",
+      "• 避免垃圾信息或重复消息"
+    ],
+    "inspirationalQuote": "\"我认为拥有反馈循环非常重要，让你不断思考自己做了什么以及如何做得更好。\""
+  }
+} 
